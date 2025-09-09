@@ -1,0 +1,22 @@
+name: fashion_shop
+description: Demo shop
+publish_to: "none"
+
+environment:
+  sdk: ">=2.18.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  provider: ^6.0.5
+  google_fonts: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - images/1.jpg
+    - images/2.jpg
+    - images/3.jpg
+    - images/4.jpg
+    - images/avatar.png # ✅ أضف السطر ده (واحفظ صورة avatar هنا)
